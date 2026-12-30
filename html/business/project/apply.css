@@ -1,0 +1,52 @@
+.dzap{margin:0;background:#FFFFFF;font-family:"Inter Tight",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#0A0A0A;-webkit-font-smoothing:antialiased}
+.dzap a{color:#094BF4;text-decoration:none}
+.dzap a:hover{text-decoration:underline}
+.dzap input::placeholder,.dzap textarea::placeholder{color:#A3A3A6}
+.dzap .dcx-0:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-1:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-2:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-3:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-4:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-5:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-6:hover{color:#FFFFFF;text-decoration:none}
+.dzap .dcx-7:hover{transform:translateY(-1px)}
+.dzap .dcx-8:hover{transform:translateY(-1px)}
+.dzap .dcx-9:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-10:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-11:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-12:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-13:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-14:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-15:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-16:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-17:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-18:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-19:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-20:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-21:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-22:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-23:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-24:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-25:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-26:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-27:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-28:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-29:hover{background:#E4E6EB;color:#0A0A0A}
+.dzap .dcx-30:hover{text-decoration:underline}
+.dzap .dcx-31:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-32:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-33:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-34:hover{background:#E4E6EB;color:#0A0A0A}
+.dzap .dcx-35:hover{text-decoration:underline}
+.dzap .dcx-36:hover{border-color:#094BF4}
+.dzap .dcx-37:hover{border-color:#094BF4;color:#094BF4}
+.dzap .dcx-38:focus{border-color:#0A0A0A;box-shadow:0 0 0 3px rgba(9,75,244,0.18)}
+.dzap .dcx-39:hover{border-color:#0A0A0A}
+.dzap .dcx-40:hover{background:#E4E6EB}
+.dzap .dcx-41:hover{transform:translateY(-1px)}
+.dzap .dcx-42:active{transform:scale(0.99)}
+.dzap .dcx-43:hover{color:#094BF4}
+/* khớp với theme /business/: thân thiết kế nằm trong .dzap nên không đè body */
+.dzap{display:block}
+.dzap img{max-width:100%}
+@media (max-width:640px){.dzap h1{font-size:32px!important}.dzap h2{font-size:22px!important}}

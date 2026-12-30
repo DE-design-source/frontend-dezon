@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dezon Business — Hệ thống thư viện dữ liệu chuyên ngành Kiến trúc, Nội thất và Xây dựng tại Việt Nam</title>
+<meta name="description" content="Nền tảng số hóa dữ liệu ngành Kiến trúc, Nội thất và Xây dựng tại Việt Nam. Dezon kết nối Nhà cung cấp, Nhà thiết kế, Nhà thầu và Chủ đầu tư qua một hệ thống thư viện dữ liệu chuyên ngành chuẩn hóa, minh bạch.">
+<link rel="canonical" href="/business/">
+<!-- og: thumb khi chia se link (them 04/08/2026) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dezon">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="/business/">
+<meta property="og:title" content="Dezon Business — Hệ thống thư viện dữ liệu chuyên ngành Kiến trúc, Nội thất và Xây dựng tại Việt Nam">
+<meta property="og:description" content="Nền tảng số hóa dữ liệu ngành Kiến trúc, Nội thất và Xây dựng tại Việt Nam. Dezon kết nối Nhà cung cấp, Nhà thiết kế, Nhà thầu và Chủ đầu tư qua một hệ thống thư viện dữ liệu chuyên ngành chuẩn hóa, minh bạch.">
+<meta property="og:image" content="/business/assets/img/og-dezon-business.jpg">
+<meta property="og:image:secure_url" content="/business/assets/img/og-dezon-business.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dezon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dezon Business — Hệ thống thư viện dữ liệu chuyên ngành Kiến trúc, Nội thất và Xây dựng tại Việt Nam">
+<meta name="twitter:description" content="Nền tảng số hóa dữ liệu ngành Kiến trúc, Nội thất và Xây dựng tại Việt Nam. Dezon kết nối Nhà cung cấp, Nhà thiết kế, Nhà thầu và Chủ đầu tư qua một hệ thống thư viện dữ liệu chuyên ngành chuẩn hóa, minh bạch.">
+<meta name="twitter:image" content="/business/assets/img/og-dezon-business.jpg">
+
+<link rel="stylesheet" href="assets/lp.css?v=20260806">
+<link rel="icon" type="image/png" sizes="32x32" href="/wp-content/uploads/2026/03/cropped-Dezon-icon-2026-1-1-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/wp-content/uploads/2026/03/cropped-Dezon-icon-2026-1-1-192x192.png">
+<link rel="apple-touch-icon" href="/wp-content/uploads/2026/03/cropped-Dezon-icon-2026-1-1-180x180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="/_ext/fonts.googleapis.com/css2-C43ECC9F38.css" rel="stylesheet">
+<style>
+  /* ---------- đồng bộ font & theme với dezon.vn/gioi-thieu (chỉ áp dụng cho trang này) ---------- */
+  :root {
+    --blue: #094bf4;
+    --ink: #0a0a0a;
+    --muted: #6b6b6b;
+    --line: #e9e9e9;
+    --soft: #f5f5f5;
+    --dark: #0a0a0a;
+  }
+  body { font-family: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  h1, h2, h3, h4 { font-weight: 500; letter-spacing: -.01em; }
+  .btn { border-radius: 8px; font-weight: 500; }
+  .btn--outline { background: #fff; }
+  .tag { border-radius: 8px; color: var(--ink); font-weight: 600; border-color: #c7c7c7; background: none; }
+
+  /* ---------- bổ sung riêng cho trang chủ Dezon Business ---------- */
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .wrap--wide { max-width: 1400px; }
+  .icard h3 { font-size: 17px; }
+  .icard .more { display: inline-block; margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--blue); text-decoration: none; }
+  .icard .more:hover { text-decoration: underline; }
+  .hub { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; height: 100%; background: #fff; }
+  .hub .kicker { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+  .hub h3 { margin-bottom: 10px; }
+  .hub p { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
+  .contact-row { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+  .contact-row .ico { width: 48px; height: 48px; flex: none; border-radius: 10px; background: none; color: var(--blue); display: grid; place-items: center; }
+  .contact-row .ico svg { width: 27px; height: 27px; }
+  .contact-row h4 { margin: 0; }
+  .contact-row p, .contact-row a { font-size: 14px; color: var(--muted); margin: 0; text-decoration: none; }
+  .contact-row a { color: var(--blue); font-weight: 600; }
+  @media (max-width: 900px) {
+    .grid-4 { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .grid-4 { grid-template-columns: 1fr; }
+  }
+</style>
+<!--dz-biz-headseo-->
+<script async type="text/plain" data-clone-disabled-src="https://www.googletagmanager.com/gtag/js?id=GT-PZMDVDX7"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","GT-PZMDVDX7");</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"/#organization","name":"Dezon","url":"/","logo":"/icons/dz-512x512.png","description":"Nền tảng chuẩn hóa dữ liệu ngành xây dựng & nội thất, kết nối gia chủ với nhà thầu, nhà cung cấp và giới chuyên môn."},{"@type":"WebSite","@id":"/business/#website","url":"/business/","name":"Dezon Business","publisher":{"@id":"/#organization"}}]}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/wp-content/themes/decox/assets/images/Dezon-2026-SVG-black.svg" alt="Dezon" class="logo" style="height:22px;width:auto;vertical-align:middle;filter:brightness(0) invert(1)"></a>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false">☰</button>
+    <nav class="topnav">
+      <a class="is-active" href="./">Business</a>
+      <span>|</span>
+      <a href="studio/">for Studios</a>
+      <span>|</span>
+      <a href="supplier/">for Suppliers</a>
+      <span>|</span>
+      <a href="creator/">for Creators</a>
+      <span>|</span>
+      <a href="contractor/">for Contractors</a>
+      <span>|</span>
+      <a href="register/">Register</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Hệ thống thư viện dữ liệu chuyên ngành<br>trong lĩnh vực Kiến trúc, Nội thất<br>và Xây dựng tại Việt Nam</h1>
+    <p class="cta"><a class="btn" href="/business/register/">Đăng ký tham gia</a></p>
+    <p class="lead" style="margin-top:34px;max-width:900px;margin-left:auto;margin-right:auto">
+      Với sứ mệnh chuẩn hóa dữ liệu ngành, Dezon tạo nên một nền tảng số hóa giúp các Nhà cung cấp (Supplier), Nhà thiết kế, Nhà thầu và khách hàng quản lý thông tin một cách khoa học, hiệu quả. Không chỉ ở vai trò lưu trữ, Dezon còn là cầu nối chiến lược, trực tiếp kết nối các đơn vị nhà thầu xây dựng, nhà cung ứng, đội ngũ kiến trúc sư, chủ đầu tư và các dự án tiềm năng, định hình một chuẩn mực làm việc chuyên nghiệp và minh bạch.
+    </p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap center">
+    <span class="tag">04 Giá trị cốt lõi</span>
+    <h2>Giải pháp dựa trên dữ liệu thực tế</h2>
+    <p class="lead">Tại Dezon, chúng tôi mang đến giải pháp dựa trên dữ liệu thực tế thông qua 4 giá trị cốt lõi dành cho toàn bộ hệ sinh thái đối tác kinh doanh.</p>
+  </div>
+  <div class="wrap wrap--wide" style="margin-top:44px">
+    <div class="grid grid-4">
+      <div class="icard">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></div>
+        <h3>Ghi danh Thương hiệu vào Dự án</h3>
+        <p>Dezon đề cao giá trị thực của sự đóng góp. Khi một dự án được công bố trên thư viện, chúng tôi thực hiện ghi danh trang trọng tên tuổi các Nhà cung cấp, Nhà thầu đã tham gia thực hiện, khẳng định vị thế, xây dựng uy tín dựa trên sản phẩm thực — việc thực, minh chứng năng lực mạnh mẽ nhất với khách hàng tương lai.</p>
+      </div>
+      <div class="icard">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h3>Chuẩn hóa Hồ sơ năng lực &amp; đấu thầu</h3>
+        <p>Dezon hỗ trợ đối tác xây dựng bộ Hồ sơ năng lực (Profile) chuyên nghiệp, được chứng thực bởi hình ảnh công trình và dữ liệu dự án thực tế. Tạo dựng niềm tin với khách hàng, kết nối đối tác vào các dự án triển vọng, mở ra cơ hội tiếp cận những công trình quy mô mà các đơn vị đơn lẻ thường khó tiếp cận.</p>
+      </div>
+      <div class="icard">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <h3>Ấn phẩm truyền thông chuyên nghiệp</h3>
+        <p>Trong ngành kiến trúc, hình ảnh là ngôn ngữ đại diện giá trị. Dezon hỗ trợ đối tác thực hiện ảnh, video, podcast dự án đạt chuẩn quốc tế, tích hợp vào một trang Profile riêng trên nền tảng Dezon, đưa sản phẩm thương hiệu chạm tới kiến trúc sư và các công ty thiết kế nhanh chóng, tinh tế.</p>
+      </div>
+      <div class="icard">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+        <h3>Tích hợp dữ liệu vào Dezon Planning</h3>
+        <p>Thông tin sản phẩm của đối tác được tích hợp trực tiếp vào hệ thống dữ liệu; hệ thống tự động đề xuất sản phẩm vào khái toán dự án qua ứng dụng Dezon Planning — giúp thương hiệu xuất hiện và tạo nhận thức ngay từ giai đoạn lập kế hoạch, thời điểm vàng để khách hàng ra quyết định.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--dark">
+  <div class="wrap center">
+    <span class="tag" style="color:#fff;border-color:#fff;background:none">Không chỉ là lưu trữ</span>
+    <h2>Một cầu nối chiến lược cho<br>toàn ngành Kiến trúc – Xây dựng</h2>
+    <p class="lead" style="max-width:820px;margin:0 auto">Dezon trực tiếp kết nối các đơn vị nhà thầu xây dựng, nhà cung ứng, đội ngũ kiến trúc sư, chủ đầu tư và các dự án tiềm năng — định hình một chuẩn mực làm việc chuyên nghiệp và minh bạch cho toàn hệ sinh thái.</p>
+    <p style="margin-top:34px"><a class="btn btn--onDark" href="/">Khám phá ngay</a></p>
+  </div>
+</section>
+
+<section class="section--soft">
+  <div class="wrap center">
+    <span class="tag">Hệ sinh thái đối tác</span>
+    <h2>Chọn đúng hướng đồng hành<br>với Dezon Business</h2>
+    <p class="lead">Mỗi đối tượng đối tác sở hữu một trang thương hiệu riêng, được chuẩn hóa theo đặc thù ngành nghề trong cùng một hệ sinh thái dữ liệu.</p>
+  </div>
+  <div class="wrap" style="margin-top:44px">
+    <div class="grid grid-4">
+      <div class="hub">
+        <span class="kicker">for Contractors</span>
+        <h3>Nhà thầu thi công</h3>
+        <p>Ghi danh năng lực thi công, đưa hồ sơ dự án vào trung tâm quyết định chọn thầu của chủ đầu tư và kiến trúc sư.</p>
+        <a class="more" href="/business/contractor/">Xem trang dành cho Nhà thầu →</a>
+      </div>
+      <div class="hub">
+        <span class="kicker">for Studios</span>
+        <h3>Studio thiết kế</h3>
+        <p>Chuẩn hóa hồ sơ năng lực thiết kế, kết nối trực tiếp với chủ đầu tư và các dự án đang tìm kiếm đơn vị thiết kế phù hợp.</p>
+        <a class="more" href="/business/studio/">Xem trang dành cho Studio →</a>
+      </div>
+      <div class="hub">
+        <span class="kicker">for Suppliers</span>
+        <h3>Nhà cung cấp</h3>
+        <p>Tích hợp sản phẩm và vật tư vào công cụ khái toán Dezon Planning, xuất hiện đúng thời điểm dự án lập kế hoạch.</p>
+        <a class="more" href="/business/supplier/">Xem trang dành cho Nhà cung cấp →</a>
+      </div>
+      <div class="hub">
+        <span class="kicker">for Creators</span>
+        <h3>Nhà sáng tạo nội dung</h3>
+        <p>Tham gia để trở thành những nhà sáng tạo nội dung gồm hình ảnh và video, trở thành cầu nối giữa các bên.</p>
+        <a class="more" href="/creator/">Xem trang dành cho Creators →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta-band">
+  <div class="wrap">
+    <p class="statement" style="margin-bottom:22px">Sẵn sàng đưa thương hiệu của bạn vào hệ thống thư viện dữ liệu chuyên ngành cùng cộng đồng chủ đầu tư, kiến trúc sư và các dự án tại Việt Nam.</p>
+    <a class="btn" href="/business/register/">Đăng ký tham gia</a>
+  </div>
+</section>
+
+<section class="section--soft">
+  <div class="wrap center">
+    <span class="tag">Liên hệ</span>
+    <h2>Tìm hiểu thêm về cách thức<br>tham gia vào hệ sinh thái Dezon</h2>
+  </div>
+  <div class="wrap" style="margin-top:40px">
+    <div class="grid grid-3">
+      <div class="contact-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+        <div><h4>Ghi danh</h4><a href="/business/register/">Ghi danh &rarr;</a></div>
+      </div>
+      <div class="contact-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6c0 1.1-.9 2-2 2H4a2 2 0 0 1-2-2"/><path d="M2 6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"/><polyline points="2 7 12 13 22 7"/></svg></div>
+        <div><h4>Email</h4><a href="mailto:support@dezon.vn">support@dezon.vn</a></div>
+      </div>
+      <div class="contact-row">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><h4>Hotline</h4><a href="tel:0935489789">0935489789</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand"><img src="/wp-content/themes/decox/assets/images/Dezon-2026-SVG-black.svg" alt="Dezon" style="height:26px;width:auto;filter:brightness(0) invert(1)"></div>
+        <p class="tagline">Design and build data zone</p>
+        <p class="tagline">Hotline: <a href="tel:0935489789">0935489789</a></p>
+        <p class="tagline">Email: <a href="mailto:support@dezon.vn">support@dezon.vn</a></p>
+        <ul class="social">
+          <li><a href="https://www.facebook.com/dezonvn/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></li>
+          <li><a href="https://www.facebook.com/dezonvn/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a></li>
+          <li><a href="https://www.youtube.com/@supportdezon" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/@dezonvn" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+        </ul>
+      </div>
+      <div><h4>Hỗ trợ</h4><ul>
+        <li><a href="/phong-du-an/">Mẫu thiết kế nội thất</a></li>
+        <li><a href="/cap-nhat/">Nhật ký cập nhật</a></li>
+        <li><a href="https://shop.dezon.vn/">Shop</a></li>
+      </ul></div>
+      <div><h4>Công ty</h4><ul>
+        <li><a href="/gioi-thieu/">Giới thiệu</a></li>
+        <li><a href="/supplier/">Đối tác</a></li>
+        <li><a href="/tin-tuc/">Blog</a></li>
+      </ul></div>
+      <div><h4>Pháp lý</h4><ul>
+        <li><a href="/chinh-sach-bao-mat-va-quyen-rieng-tu/">Chính sách riêng tư</a></li>
+        <li><a href="/dezon-supplier-terms-partner-policy/">Chính sách đối tác</a></li>
+        <li><a href="/dieu-khoan-su-dung-dich-vu/">Điều khoản dịch vụ</a></li>
+        <li><a href="/dezon-ai-safety/">AI Safety</a></li>
+      </ul></div>
+      <div><h4><a href="/business/" style="color:inherit;text-decoration:none">Giải pháp kinh doanh</a></h4><ul>
+        <li><a href="/business/contractor/">Dành cho Nhà thầu</a></li>
+        <li><a href="/business/supplier/">Dành cho Supplier</a></li>
+        <li><a href="/business/studio/">Dành cho Studio</a></li>
+              <li><a href="/business/project">Đăng tải dự án</a></li>
+      </ul></div>
+    </div>
+    <div class="bar">© 2026 Dezon. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>(function(){var b=document.querySelector(".nav-toggle"),n=document.querySelector(".topnav");if(!b||!n)return;b.addEventListener("click",function(){var o=n.classList.toggle("is-open");b.setAttribute("aria-expanded",o?"true":"false");});})();</script>
+</body>
+</html>

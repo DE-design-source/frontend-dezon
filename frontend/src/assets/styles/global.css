@@ -1,0 +1,5 @@
+/* #root không tạo hộp bao: các phần tử của trang nằm như con trực tiếp của <body>, bố cục giống trang gốc.
+   CSS của từng trang là CSS gốc của theme WordPress, nạp theo trang (data/<trang>Data.js -> META.head, services/headService.js). */
+#root {
+  display: contents;
+}
